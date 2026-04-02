@@ -1,0 +1,6 @@
+{
+  "projectName": "Mobile Application", 
+  "testCases": [
+    { "card": "Offline mode", "column": "In Progress", "tags": ["Feature", "High Priority"] }
+  ]
+}

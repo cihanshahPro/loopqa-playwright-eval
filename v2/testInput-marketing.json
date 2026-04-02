@@ -1,0 +1,6 @@
+{
+  "projectName": "Marketing Campaign",
+  "testCases": [
+    { "card": "Landing page copy", "column": "Review", "tags": ["Design"] }
+  ]
+}

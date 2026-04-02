@@ -1,0 +1,8 @@
+{
+  "projectName": "Marketing Campaign",
+  "testCases": [
+    { "card": "Social media calendar", "column": "To Do", "tags": ["Feature"] },
+    { "card": "Email campaign", "column": "In Progress", "tags": ["Design", "High Priority"] },
+    { "card": "Landing page copy", "column": "Review", "tags": ["Design"] }
+  ]
+}

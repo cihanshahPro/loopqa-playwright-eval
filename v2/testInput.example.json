@@ -1,0 +1,15 @@
+{
+  "projectName": "API Service",
+  "testCases": [
+    {
+      "card": "Database optimization",
+      "column": "Backlog",
+      "tags": ["Performance", "Critical"]
+    },
+    {
+      "card": "User authentication API",
+      "column": "Testing",
+      "tags": ["Security", "Backend"]
+    }
+  ]
+}
